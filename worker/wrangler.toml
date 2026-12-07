@@ -1,0 +1,9 @@
+name = "stack-ai-flow"
+main = "src/index.ts"
+compatibility_date = "2025-04-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "stack-ai-flow-db"
+database_id = "2e0b6b58-dbc1-4e11-8144-8b15ed6fb8c1"
+migrations_dir = "migrations"

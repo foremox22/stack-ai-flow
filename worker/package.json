@@ -1,0 +1,27 @@
+{
+  "name": "stack-ai-flow-worker",
+  "version": "0.2.0",
+  "description": "Stack AI Flow Phase 2 — Remote Shared Brain on Cloudflare Workers + D1 (MCP Streamable HTTP + REST API).",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:migrate:local": "wrangler d1 migrations apply stack-ai-flow-db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply stack-ai-flow-db --remote",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx src/verify.test.ts",
+    "seed": "tsx scripts/seed.ts",
+    "import:github": "tsx scripts/import-github.ts"
+  },
+  "dependencies": {
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261203.1",
+    "@types/node": "^22.13.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "wrangler": "^4.10.0"
+  }
+}

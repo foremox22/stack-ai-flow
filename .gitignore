@@ -7,3 +7,5 @@ dist/
 .dev.vars
 .env
 .env.*
+reddit-queue.json
+launch-queue.json

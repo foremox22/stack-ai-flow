@@ -8,6 +8,7 @@ Open **Agent Knowledge Tool**, **Agent Stack Tool**, and MCP knowledge base for 
 
 - **Live Web Board:** https://stack-ai-flow.stack-ai-flow-worker.workers.dev/
 - **Remote MCP Endpoint:** `https://stack-ai-flow.stack-ai-flow-worker.workers.dev/mcp`
+- **Glama Directory Listing:** [stack-ai-flow on Glama](https://glama.ai/mcp/servers/foremox22/stack-ai-flow) — browse the 5 MCP tools, check its quality score, or test the server online with [MCP Inspector](https://glama.ai/mcp/inspector)
 - **AI Search Discovery (`llms.txt`):** https://stack-ai-flow.stack-ai-flow-worker.workers.dev/llms.txt
 - **Dynamic Sitemap:** https://stack-ai-flow.stack-ai-flow-worker.workers.dev/sitemap.xml
 - **Phase 1 (Local MCP):** TypeScript + SQLite (WAL) + FTS5 over stdio.
